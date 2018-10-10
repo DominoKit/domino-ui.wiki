@@ -6,7 +6,7 @@ Domino-ui is a java UI library for easy building of maintainable web application
 
 **TOC**  
 * [Get Started](https://github.com/DominoKit/domino-ui/wiki/Getting-started)
-* [Documentation](#documentation)
+* [Documentation](https://github.com/DominoKit/domino-ui/wiki/Documentation)
 
 
 
