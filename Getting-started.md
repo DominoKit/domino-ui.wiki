@@ -7,15 +7,8 @@ Let's create your first domino-ui project, steps below will guide you through th
 ***
 There is more than one way to create a new domino-ui project and we will go through them all
 
-## Method 1: Use domino-ui simple CLI
-
-
-
----
-
-
-
-## Method 2: Create project from domino-ui archetype:
+## Method 1: Create project from domino-ui archetype: 
+> ==recommended for learning the lib==
 
 ### Prerequisites
 * Java
@@ -67,7 +60,7 @@ In project root folder make sure the file **run.sh** is executable then execute
 [localhost:8080](http://localhost:8080)
 
 ***
-## Method 3: Create project Nalu project initializer
+## Method 2: Create project Nalu project initializer
 
 ***
 [Nalu](https://github.com/NaluKit/nalu) is a lightweight MVP framework which comes with a project initializer for easy getting started and offers domino-ui as the default widget set
@@ -97,7 +90,7 @@ From the gwt devmode dialog click on **Launch default browser**
 
 ---
 
-## Method 4: adding domino-ui to an existing project
+## Method 3: adding domino-ui to an existing project
 
 
 If you want to add domino-ui to an existing project rather than starting one from scratch you will need to follow these steps
@@ -126,5 +119,15 @@ If you want to add domino-ui to an existing project rather than starting one fro
 `<inherits name="org.dominokit.domino.ui.DominoUI"/>`
 
 with this you should be ready to use domino-ui in your project.
+
+
+## Create a project with spring-boot 
+
+[GWTBoot](https://github.com/gwtboot/gwt-boot-modules) is a set of starter modules for gwt with spring-boot as a backend that already offer a module for domino-ui:
+[gwt-boot-starter-ui-domino](https://github.com/gwtboot/gwt-boot-modules/tree/master/gwt-boot-starters/gwt-boot-starter-ui-domino)
+
+there is 2 ready samples using this starter modules for domino-ui, [gwt-boot-sample-ui-domino](https://github.com/gwtboot/gwt-boot-samples/tree/master/gwt-boot-sample-ui-domino) which is a pure gwt sample without dependency injection nor mvp framworks and [gwt-boot-sample-ui-domino-dagger2](https://github.com/gwtboot/gwt-boot-samples/tree/master/gwt-boot-sample-ui-domino-dagger2) which is the same sample but uses dagger2 for dependency injection.
+
+
 
 
