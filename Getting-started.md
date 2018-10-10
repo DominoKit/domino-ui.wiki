@@ -8,7 +8,7 @@ Let's create your first domino-ui project, steps below will guide you through th
 There is more than one way to create a new domino-ui project and we will go through them all
 
 ## Method 1: Create project from domino-ui archetype: 
-> ==recommended for learning the lib==
+> _recommended for learning the lib_
 
 ### Prerequisites
 * Java
