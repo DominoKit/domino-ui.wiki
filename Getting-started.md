@@ -21,9 +21,9 @@ There is more than one way to create a new domino-ui project and we will go thro
 * Execute the below command, it will create a new domino-ui project.
 ```bash
  mvn archetype:generate \
-	-DarchetypeGroupId=org.dominokit \
-	-DarchetypeArtifactId=domino-ui-archetype \
-	-DarchetypeVersion=1.0-SNAPSHOT
+   -DarchetypeGroupId=org.dominokit \
+   -DarchetypeVersion=1.0-SNAPSHOT \
+   -DarchetypeArtifactId=dominouiStarter-archetype
 ```
 While executing, it will ask you to fill some values : **groupId**, **artifactId**, **version**, **package**
 * Once the last commands complete cd into the generated project folder, the folder name is the artifact name you entered in the previous step.
