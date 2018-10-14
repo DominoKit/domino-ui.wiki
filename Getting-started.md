@@ -26,7 +26,7 @@ There is more than one way to create a new domino-ui project and we will go thro
    -DarchetypeArtifactId=dominouiStarter-archetype
 ```
 While executing, it will ask you to fill some values : **groupId**, **artifactId**, **version**, **package**
-* Once the last commands complete cd into the generated project folder, the folder name is the artifact name you entered in the previous step.
+* Once the last command completed, cd into the generated project folder, the folder name is the artifact name you entered in the previous step.
 * Execute the command : `mvn clean install`.
 
 ### Run the generated project
