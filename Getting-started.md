@@ -60,7 +60,7 @@ In project root folder make sure the file **run.sh** is executable then execute
 [localhost:8080](http://localhost:8080)
 
 ***
-## Method 2: Create project Nalu project initializer
+## Method 2: Create project using Nalu project initializer
 
 ***
 [Nalu](https://github.com/NaluKit/nalu) is a lightweight MVP framework which comes with a project initializer for easy getting started and offers domino-ui as the default widget set
