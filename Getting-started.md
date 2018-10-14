@@ -128,6 +128,19 @@ with this you should be ready to use domino-ui in your project.
 
 there is 2 ready samples using this starter modules for domino-ui, [gwt-boot-sample-ui-domino](https://github.com/gwtboot/gwt-boot-samples/tree/master/gwt-boot-sample-ui-domino) which is a pure gwt sample without dependency injection nor mvp framworks and [gwt-boot-sample-ui-domino-dagger2](https://github.com/gwtboot/gwt-boot-samples/tree/master/gwt-boot-sample-ui-domino-dagger2) which is the same sample but uses dagger2 for dependency injection.
 
+----------------------------
+
+## Where to go next:
+
+- Starting by checking our [demo](https://dominokit.github.io/domino-ui-demo/index.html?theme=indigo#home) app and try different code snippets, learn more about the layout, and start testing one component at a time.
+
+- Joining our [gitter](https://gitter.im/domino-gwt/domino-ui) channel is a very good idea, we will be there to answer your questions and help you if you face any issue, we help with both domino-ui and gwt related stuff.
+
+- Chekout the [sample applications](https://dominokit.github.io/domino-ui-demo/index.html?theme=indigo#samples) built with domino-ui, we have some listed in our demo app
+
+
+
+
 
 
 
