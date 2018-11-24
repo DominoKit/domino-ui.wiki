@@ -29,6 +29,11 @@ There is more than one way to create a new domino-ui project and we will go thro
 	<id>vertispan-snapshots</id>
 	<name>Vertispan Snapshots</name>
 	<url>https://repo.vertispan.com/gwt-snapshot/</url>
+	<snapshots>
+		<enabled>true</enabled>
+		<updatePolicy>always</updatePolicy>
+		<checksumPolicy>fail</checksumPolicy>
+	</snapshots>
 </repository>
 ```
 
