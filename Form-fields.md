@@ -18,3 +18,6 @@ The new fields comes with the following changes :
 **Notes**
 
 `setLeftAddOn` and `setRightAdddOn` methods are now deprecated, please the new methods starts with `add` instead.
+
+
+to change the field style use the method `setFieldStyle` method, this will setup the style for individual fields, and to apply a default style for all fields use the `DominoFields.INSTANCE.setDefaultFieldsStyle()`, this should be called before any field creation so it is recommended to call it in the application entry point.
