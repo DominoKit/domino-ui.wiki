@@ -14,7 +14,7 @@ There is more than one way to create a new domino-ui project and we will go thro
 * Java
 * Maven
 
-###Steps
+### Steps
 
 * Download and install dominokit-cli tool from here [dominokit-cli](https://github.com/DominoKit/domino-cli/releases)
 
