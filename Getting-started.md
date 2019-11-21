@@ -7,8 +7,24 @@ Let's create your first domino-ui project, steps below will guide you through th
 ***
 There is more than one way to create a new domino-ui project and we will go through them all
 
-## Method 1: Create project from domino-ui archetype: 
-> _recommended for learning the lib_
+## Method 1: Create project using dominokit-cli tool:
+
+
+### Prerequisites
+* Java
+* Maven
+
+###Steps
+
+* Download and install dominokit-cli tool from here [dominokit-cli](https://github.com/DominoKit/domino-cli/releases)
+
+* After installing the tool in a terminal execute the following command:
+```
+dominokit gen app -n [yourAppNameHere] -t ui -g [groupId here]
+```
+* Your are done, CD into the project folder, execute `mvn clean install` and run the application using the provided `run.sh` file.
+
+## Method 2: Create project from domino-ui archetype: 
 
 ### Prerequisites
 * Java
@@ -83,7 +99,7 @@ In project root folder make sure the file **run.sh** is executable then execute
 [localhost:8080](http://localhost:8080)
 
 ***
-## Method 2: Create project using Nalu project initializer
+## Method 3: Create project using Nalu project initializer
 
 ***
 [Nalu](https://github.com/NaluKit/nalu) is a lightweight MVP framework which comes with a project initializer for easy getting started and offers domino-ui as the default widget set
@@ -113,7 +129,7 @@ From the gwt devmode dialog click on **Launch default browser**
 
 ---
 
-## Method 3: adding domino-ui to an existing project
+## Method 4: adding domino-ui to an existing project
 
 
 If you want to add domino-ui to an existing project rather than starting one from scratch you will need to follow these steps
