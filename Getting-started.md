@@ -155,6 +155,7 @@ If you want to add domino-ui to an existing project rather than starting one fro
 </dependency>
 ```
 - in your .gwt.xml file add the following inherits :
+
 `<inherits name="org.dominokit.domino.ui.DominoUI"/>`
 
 with this you should be ready to use domino-ui in your project.
