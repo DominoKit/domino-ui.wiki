@@ -172,11 +172,11 @@ there is 2 ready samples using this starter modules for domino-ui, [gwt-boot-sam
 
 ## Where to go next:
 
-- Starting by checking our [demo](https://dominokit.github.io/domino-ui-demo/index.html?theme=indigo#home) app and try different code snippets, learn more about the layout, and start testing one component at a time.
+- Starting by checking our [demo](https://demo.dominokit.org/home?theme=indigo) app and try different code snippets, learn more about the layout, and start testing one component at a time.
 
 - Joining our [gitter](https://gitter.im/domino-gwt/domino-ui) channel is a very good idea, we will be there to answer your questions and help you if you face any issue, we help with both domino-ui and gwt related stuff.
 
-- Chekout the [sample applications](https://dominokit.github.io/domino-ui-demo/index.html?theme=indigo#samples) built with domino-ui, we have some listed in our demo app
+- Chekout the [sample applications](https://demo.dominokit.org/samples?theme=indigo) built with domino-ui, we have some listed in our demo app
 
 
 
