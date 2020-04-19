@@ -169,6 +169,15 @@ with this you should be ready to use domino-ui in your project.
 there is 2 ready samples using this starter modules for domino-ui, [gwt-boot-sample-ui-domino](https://github.com/gwtboot/gwt-boot-samples/tree/master/gwt-boot-sample-ui-domino) which is a pure gwt sample without dependency injection nor mvp framworks and [gwt-boot-sample-ui-domino-dagger2](https://github.com/gwtboot/gwt-boot-samples/tree/master/gwt-boot-sample-ui-domino-dagger2) which is the same sample but uses dagger2 for dependency injection.
 
 ----------------------------
+> Static resources are available as a webjar dependency :
+```xml
+<dependency>
+  <groupId>org.dominokit</groupId>
+  <artifactId>domino-ui-webjar</artifactId>
+  <version>1.0-SNAPSHOT</version>
+</dependency>
+```
+----------------------------
 
 ## Where to go next:
 
