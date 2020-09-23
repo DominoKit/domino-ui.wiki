@@ -35,9 +35,12 @@ This will result in generating the `AppColor` interface which will have referenc
 
 The generated content will also include an optional HTML page to demo those colors.
 
+> For more info about the annotations parameters please the java docs on those annotation to see how you can tweak the generated content.
+
 Once the classes are generated, you can use them in the code, e.g `AppColor.CUSTOM_RED` and you can link the generated css resources in your HTML page.
 
 Find the complete sample here : [Color generation demo](https://github.com/DominoKit/color-gen-demo)
+
 
 
 
