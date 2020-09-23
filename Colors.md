@@ -6,6 +6,17 @@ In domino-ui a color is a set of Java classes and CSS assets and writing those m
 
 So, in order to make such a task easier domino-ui introduces an annotation processor to generate those classes and CSS assets for you, to generate those files, you will simply create a package-info class and annotate the package with `@ColorSet` in which you can specify one or more `@ColorInfo`, in the ColorInfo you specify the color name and the color hex value, the system will generate all color shades variations for you but even that can be overridden for each specific shade using the @ColorShades` annotation nested within the `@ColorInfo` annotation.
 
+But before we start you need to add the following dependency to your application
+
+```xml
+    <dependency>
+      <groupId>org.dominokit</groupId>
+      <artifactId>theme-processor</artifactId>
+      <version>${domino.ui.version}</version>
+      <scope>provided</scope>
+    </dependency>
+```
+
 ### Examples
 
 ```java
