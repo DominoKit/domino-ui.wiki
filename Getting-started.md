@@ -20,7 +20,7 @@ There is more than one way to create a new domino-ui project and we will go thro
 
 * After installing the tool in a terminal execute the following command:
 ```
-dominokit gen app -n [yourAppNameHere] -t ui -g [groupId here]
+dominokit gen app -n [yourAppNameHere] -t basic -g [groupId here]
 ```
 * Your are done, CD into the project folder, execute `mvn clean install` and run the application using the provided `run.sh` file.
 
