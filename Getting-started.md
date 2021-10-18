@@ -74,12 +74,12 @@ If you want to add domino-ui to an existing project rather than starting one fro
 <dependency>
   <groupId>org.dominokit</groupId>
   <artifactId>domino-ui</artifactId>
-  <version>1.0.0-RC5</version>
+  <version>1.0.0-RC10</version>
 </dependency>
 <dependency>
   <groupId>org.dominokit</groupId>
   <artifactId>domino-ui</artifactId>
-  <version>1.0.0-RC5</version>
+  <version>1.0.0-RC10</version>
   <classifier>sources</classifier>
 </dependency>
 ```
@@ -103,7 +103,7 @@ there is 2 ready samples using this starter modules for domino-ui, [gwt-boot-sam
 <dependency>
   <groupId>org.dominokit</groupId>
   <artifactId>domino-ui-webjar</artifactId>
-  <version>1.0.0-RC5</version>
+  <version>1.0.0-RC10</version>
 </dependency>
 ```
 ----------------------------
