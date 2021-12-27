@@ -31,6 +31,8 @@ follow the steps [here](https://github.com/tbroyer/gwt-maven-archetypes) then fo
 ## Method 3: Create project using Nalu project initializer
 
 ***
+> Nalu project nitializer is not maintained by DominoKit team, we recommend creating DominoKit projects with domino-cli, but if you face issues with Nalu Initializer please visit the project repository for more support.
+
 [Nalu](https://github.com/NaluKit/nalu) is a lightweight MVP framework which comes with a project initializer for easy getting started and offers domino-ui as the default widget set
 
 The UI for Nalu project initializer itself is built using domino-ui, find Nalu initializer [here](http://www.mvp4g.org/boot-starter-nalu/BootStarterNalu.html)
@@ -91,6 +93,8 @@ with this you should be ready to use domino-ui in your project.
 
 
 ## Create a project with spring-boot 
+
+> GWTBoot project is not maintained by DominoKit team, we recommend creating DominoKit projects with domino-cli, but if you face issues with GWTBoot please visit the project repository for more support.
 
 [GWTBoot](https://github.com/gwtboot/gwt-boot-modules) is a set of starter modules for gwt with spring-boot as a backend that already offer a module for domino-ui:
 [gwt-boot-starter-ui-domino](https://github.com/gwtboot/gwt-boot-modules/tree/master/gwt-boot-starters/gwt-boot-starter-ui-domino)
