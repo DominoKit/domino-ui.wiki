@@ -71,7 +71,7 @@ If you want to add domino-ui to an existing project rather than starting one fro
 <link type="text/css" rel="stylesheet" href="{module-short-name}/css/domino-ui.css"> 
 <link type="text/css" rel="stylesheet" href="{module-short-name}/css/themes/all-themes.css">
 ```
-- in your pom.xml add the following dependencies
+- in your client module pom.xml add the following dependencies
 ```xml
 <dependency>
   <groupId>org.dominokit</groupId>
