@@ -71,6 +71,8 @@ If you want to add domino-ui to an existing project rather than starting one fro
 <link type="text/css" rel="stylesheet" href="{module-short-name}/css/domino-ui.css"> 
 <link type="text/css" rel="stylesheet" href="{module-short-name}/css/themes/all-themes.css">
 ```
+> replace {module-short-name} with the name of your module - that can be found in the "rename-to" of the *.gwt.xml or if you used https://github.com/tbroyer/gwt-maven-archetypes/ to create the GWT project - it's the actual name of the module-short-name you typed in.
+
 - in your client module pom.xml add the following dependencies
 ```xml
 <dependency>
